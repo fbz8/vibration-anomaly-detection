@@ -137,7 +137,7 @@ python detect.py
 - [ ] Supervised fault classification with scikit-learn: features, cross-validation, model comparison (`ml/`)
 
 **Planned**
-- [ ] Validate on a public bearing-fault dataset (CWRU) instead of simulated data
+-[x] Validate on a public bearing-fault dataset (CWRU): 100% across unseen motor loads with Random Forest (ml/)
 - [ ] ML meets the PLC: live OPC UA data → model → fault alarm written back to the PLC/HMI
 - [ ] 1D CNN on raw vibration signals (PyTorch), compared with the feature-based models
 - [ ] TinyML: run the fault detector on a microcontroller (ESP32 + MPU6050)
