@@ -24,3 +24,5 @@ desktop.ini
 pki/
 
 plc/conveyor_station/*.Device.Application.xml
+
+*.mat
